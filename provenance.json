@@ -1,0 +1,26 @@
+{
+  "SP500.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "b9fb7ecc43ea5cbf36823692cc6ec4542b828dbe9f6e38dd1f0aca2f44d8d095"
+  },
+  "NASDAQCOM.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "18a05d0dbb80a2c184a3f1682f96b42703445daef36bac4f0619beacbdfed872"
+  },
+  "DJIA.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "35fed68800681f0b40dcc93326077a053d038c72038d7407993c0520d4cb8778"
+  },
+  "DEXUSEU.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "6fced3350e3bed957a9890f03b14804c0cfc9fc2a9f643a9368682743bed8cb4"
+  },
+  "DEXJPUS.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "70645a7884d1246256d918e560baae74ba1cdee795b631dae3163669833b2d45"
+  },
+  "DGS10.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "544329f719656cd6538bdca66cb0b62b8502e370697cd72ce5c5fd85c1cb3258"
+  }
+}

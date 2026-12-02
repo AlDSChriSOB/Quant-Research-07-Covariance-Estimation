@@ -1,0 +1,9 @@
+Training window,Test blocks,Metric,Sample covariance,Ledoit–Wolf,Shrinkage wins (% of blocks)
+63,88,Gaussian score,-56.9449,-56.6151,21.6
+63,88,Equal six risk exposures,87.33,85.3325,53.4
+63,88,60/40 equity-duration,121.4389,118.9605,54.5
+63,88,FX pair mean,23.0064,24.6236,47.7
+126,88,Gaussian score,-57.6481,-57.2354,15.9
+126,88,Equal six risk exposures,95.0927,92.7063,61.4
+126,88,60/40 equity-duration,131.8091,129.2547,63.6
+126,88,FX pair mean,24.5026,26.639,39.8

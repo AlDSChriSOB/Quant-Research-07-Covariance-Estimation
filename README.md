@@ -1,2 +1,6 @@
-# Quant-Research-07-Covariance-Estimation
-Out-of-sample covariance and shrinkage comparisons.
+# Covariance Estimation | R07
+Run `pip install -r requirements.txt` then `python run.py` to pull public FRED endpoints and regenerate the scored dashboard. Use `python run.py --cache <folder>` to replay original provider CSVs named by each FRED series ID. Raw market data are not redistributed; hashes and provider URLs are recorded in provenance.json.
+
+Compare full sample covariance and Ledoit–Wolf shrinkage using each preceding 63 or 126 common observations, scoring against later nonoverlapping 21-observation blocks with no future predictor or weights selected on the test. Fixed weights correspond to equity-duration, FX mean and equally weighted exposures. Gaussian covariance score is log determinant plus trace against next-block sample covariance (omit irrelevant constants), variance MAE is annualised squared-percentage-point error under a 252-observation convention. Alignment uses only shared sessions and discards all other dates. The tests enforce finite, paired inputs, minimum sample, chronological windows and positive definite matrices.
+
+S&P 500, Nasdaq Composite and Dow Jones are price indices (no dividends); EUR and JPY spot rates are oriented USD per unit foreign; the constant-maturity yield proxy uses fixed duration and omits carry/convexity. Different close times, domestic equity overlap and interpolation of constant maturity limit interpretation. Historical risk estimates, not investment advice.
